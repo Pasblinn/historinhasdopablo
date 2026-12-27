@@ -1,0 +1,8 @@
+# Collected data and the private channel list never go to Git
+dados/
+canais.csv
+*.env
+.env*
+
+__pycache__/
+.DS_Store
