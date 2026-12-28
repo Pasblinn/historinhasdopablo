@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Offline tests: no network and no API key needed.
 
 Run with: python3 -m unittest discover scripts

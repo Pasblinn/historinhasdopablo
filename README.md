@@ -96,7 +96,17 @@ Não publicamos nomes ou links dos nossos canais, nomes dos canais que estudamos
 | Data | O que mudou |
 | --- | --- |
 | 27/12/2026 | Primeira versão, com as duas pesquisas e a leitura das 20 horas |
+| 27/12/2026 | Licença definida e exceção oficial para métricas próprias na [Aula 4](aulas/04-espionagem.md#3-como-comparar) |
 
 Próximas leituras dos testes: 31/12/2026 e 07/01/2027.
 
-**Licença:** ainda não definida.
+## Licença
+
+Pode copiar, adaptar e usar, inclusive para ganhar dinheiro.
+
+| Parte | Licença | O que você precisa fazer |
+| --- | --- | --- |
+| Aulas, modelos e este texto | [CC BY 4.0](LICENSE) ([resumo em português](https://creativecommons.org/licenses/by/4.0/deed.pt-br)) | Dar o crédito, pôr o link da licença e dizer se mudou algo |
+| Pasta `scripts/` | [MIT](scripts/LICENSE) | Manter o aviso de licença junto do código |
+
+Exemplo de crédito: *Baseado em [Historinhas do Pablo](https://github.com/Pasblinn/historinhasdopablo), de Pasblinn, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Texto adaptado.*

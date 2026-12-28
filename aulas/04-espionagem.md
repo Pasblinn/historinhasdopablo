@@ -71,7 +71,11 @@ Regras que evitam engano:
 
 **Exemplo com números inventados.** O canal X tem sete vídeos com 48 horas ou mais: 4, 5, 6, 8, 9, 12 e 90 mil views. A mediana é 8 mil. O vídeo de 90 mil fez 11 vezes a mediana: vale estudar. No canal Y, a mediana é 200 mil e o vídeo novo fez 210 mil: é um dia normal, mesmo com mais que o dobro das views.
 
-> **Atenção à regra da API.** A política de desenvolvedores do YouTube diz que um programa não pode usar os dados da API para criar métricas novas, nem juntar dados de canais de donos diferentes (seções III.E.2 e III.E.4). Por isso o nosso script só guarda os números como o YouTube entrega, um arquivo por canal, e não faz essas contas. Na nossa leitura, o caminho seguro é anotar à mão, na [ficha](../modelos/ficha-de-video-estudado.md), os números que aparecem na página pública do vídeo e fazer a conta ali. Para automatizar, existe um pedido de auditoria e permissão (seção III.L). Confira a [política oficial](https://developers.google.com/youtube/terms/developer-policies), consultada em 27/12/2026.
+> **Atenção à regra da API.** Por padrão, a política de desenvolvedores do YouTube não deixa um programa criar métricas novas com os dados da API, nem juntar dados de canais de donos diferentes (seções III.E.2 e III.E.4). Por isso o script deste curso só guarda os números como o YouTube entrega, um arquivo por canal, e não faz essas contas. Na nossa leitura, o caminho mais simples é anotar à mão, na [ficha](../modelos/ficha-de-video-estudado.md), os números que aparecem na página pública do vídeo e fazer a conta ali.
+>
+> **Para automatizar, existe uma exceção oficial.** Quem aceita um termo extra e tem o uso aprovado pelo YouTube pode criar notas e proporções próprias, comparar canais diferentes e guardar views, curtidas, inscritos e quantidade de comentários por até 36 meses. Títulos, nomes e textos continuam no limite de 30 dias, e a métrica precisa aparecer como sua, não do YouTube. O pedido é feito no [formulário oficial](https://support.google.com/youtube/contact/yt_api_form): escolha "Section 5: Use Cases, API Integration, and Feature Implementation" e depois "Analytics & Reporting". A página não cita "vezes a mediana" nem "views por hora" pelo nome, então descreva no pedido as contas que você quer fazer.
+>
+> Fontes, consultadas em 27/12/2026: [política de desenvolvedores](https://developers.google.com/youtube/terms/developer-policies) e [regras para métricas próprias](https://developers.google.com/youtube/terms/derived-metrics-policy).
 
 ## 4. Assistir antes de explicar
 
@@ -171,7 +175,7 @@ python3 scripts/coletar.py --channels canais.csv --out dados
 
 Sai um arquivo por canal e por leitura dentro de `dados/`, com título, publicação, duração, views, curtidas e comentários.
 
-- **Leituras com mais de 30 dias são apagadas** da pasta de saída, porque a política do YouTube não deixa guardar esses números por mais tempo. Para ver antes o que sairia, use `--dry-run`.
+- **Leituras com mais de 30 dias são apagadas** da pasta de saída, porque, sem a permissão extra citada acima, a política do YouTube não deixa guardar esses números por mais tempo. Para ver antes o que sairia, use `--dry-run`.
 - **As pastas `dados/` e a lista `canais.csv` ficam fora do Git**, para ninguém publicar os canais que acompanha sem querer.
 - **A API não diz se um vídeo é Short.** O script usa a duração de até 180 segundos, então um vídeo horizontal curto também entra.
 - **Custo:** ler canais, listas e vídeos custa 1 unidade por pedido, de 10.000 grátis por dia. Dez canais gastam perto de 21. Fonte: [tabela oficial de cotas](https://developers.google.com/youtube/v3/determine_quota_cost), consultada em 27/12/2026.

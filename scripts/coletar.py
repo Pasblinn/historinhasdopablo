@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Save public numbers of recent short videos from a list of YouTube channels.
 
 Uses only the official YouTube Data API v3 and the Python standard library.
