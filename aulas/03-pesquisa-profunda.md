@@ -107,7 +107,7 @@ Junte as frentes e compare. As nossas discordaram, e foi a parte mais útil:
 
 | Uma frente disse | Outra disse | O que fizemos |
 | --- | --- | --- |
-| Roteiro da E tem os dois sinais das campeãs | Em espanhol, o mesmo roteiro parou em 6 views | Os sinais ficam como hipótese |
+| Roteiro da E tem os dois sinais das campeãs | Em espanhol, o mesmo roteiro parou em 6 views na leitura de 27/12 e perto de 2 mil na de 29/12 | Os sinais ficam como hipótese |
 | Regra que depende da família inteira foi bem em português | Em inglês e espanhol, histórias de esperar alguém foram mal | Não fazer várias parecidas |
 | Abertura com imagem impossível é comum no nicho | O nosso vídeo com a abertura mais forte parou em 990 views | Adotar por higiene, sem esperar milagre |
 

@@ -54,6 +54,7 @@ Copie esta lista e marque conforme avançar. A ordem importa mais que a velocida
 
 ## Toda semana
 
+- [ ] Preenchi a [análise semanal](analise-semanal.md), começando pelas mudanças da semana passada.
 - [ ] Li os vídeos em grupo, pela mediana.
 - [ ] Decidi só o que tinha 4 vídeos ou mais de cada lado.
 - [ ] Escolhi **uma** coisa para testar na semana seguinte. [Modelo](plano-de-teste.md)

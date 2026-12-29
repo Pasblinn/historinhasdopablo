@@ -97,7 +97,7 @@ Em 27/12 fizemos outra, com uma pergunta mais difícil: **por que duas história
 Duas perguntas serviram de controle, para derrubar explicação fácil:
 
 - A história B segurou 95% do tempo e parou em 1,6 mil views. Por quê?
-- A história E fez 75 mil views em português e 6 em espanhol. Por quê?
+- A história E fez 75 mil views em português e 6 em espanhol. Por quê? (Leitura de 27/12. Em 29/12 eram 97 mil e 2 mil: veja a [leitura da semana](../semanas/2026-12-29.md#o-que-corrigimos).)
 
 | O que a pesquisa encontrou | Força |
 | --- | --- |

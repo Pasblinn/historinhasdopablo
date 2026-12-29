@@ -114,7 +114,7 @@ Para testar depois, uma de cada vez. A regra de decisão é a mesma: medianas, 4
 
 | Hipótese | O que muda | Medida que decide | Por que pode falhar |
 | --- | --- | --- | --- |
-| Pergunta curta com resposta entre 4 e 6 s segura mais | Só os segundos 4 a 6 | Continuaram assistindo | O mesmo roteiro com pergunta parou em 6 views em espanhol |
+| Pergunta curta com resposta entre 4 e 6 s segura mais | Só os segundos 4 a 6 | Continuaram assistindo | O mesmo roteiro com pergunta parou perto de 2 mil views em espanhol, com 70,6% (atualizado em 29/12) |
 | Comédia de teimosia puxa mais que saudade | O tom, com o mesmo tamanho | Continuaram assistindo e views em 48 h | As duas campeãs saíram no mesmo dia |
 | Regra desenhada no primeiro quadro segura mais | O primeiro plano. Entra em todos os vídeos novos, então só dá para comparar com os anteriores | Continuaram assistindo | O piloto 3D já fazia isso e não andou |
 | Espanhol mais devagar segura mais | 15% menos palavras | Percentual assistido | A história D foi bem em espanhol falando rápido |

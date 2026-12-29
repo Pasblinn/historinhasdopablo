@@ -6,6 +6,8 @@
 
 Aqui estão todos os números, inclusive os ruins. Servem para você saber o que esperar e para comparar com os seus.
 
+Esta é a foto de 27/12/2026. A leitura mais nova está em [22 a 28/12/2026](../semanas/2026-12-29.md).
+
 **Nesta aula você vai:**
 
 - ver todos os números, inclusive os ruins

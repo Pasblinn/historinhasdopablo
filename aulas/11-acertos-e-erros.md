@@ -73,7 +73,7 @@ A segunda pesquisa comparou as campeãs com as que não andaram. Isso derrubou v
 ## O que ainda não entendemos
 
 - **O canal em inglês.** Cinco vídeos no ar e 1 view somada, sem aviso nem restrição no painel. O próximo passo é ver se o YouTube mostra os vídeos e as pessoas passam, ou se nem mostra.
-- **Por que a história E fez 75 mil views em português e 6 em espanhol.** Em espanhol ela teve 0% de feed, ou seja, não chegou a ser testada. Um palpite é a imagem repetida entre os canais. Outro é o horário. Nenhum foi testado.
+- **Por que a história E fez 75 mil views em português e 6 em espanhol.** Em espanhol ela teve 0% de feed, ou seja, não chegou a ser testada. Um palpite é a imagem repetida entre os canais. Outro é o horário. Nenhum foi testado. **Atualização de 29/12:** ela entrou no feed cerca de um dia depois de sair, foi a 2.074 views e parou perto disso. A pergunta continua: por que 97 mil em um idioma e 2 mil no outro? Veja a [leitura da semana](../semanas/2026-12-29.md#o-que-corrigimos).
 - **Por que a história B não andou.** Segurou 95% do tempo e teve um bom primeiro lote. A pista é que 1 em cada 3 pessoas passou o vídeo logo no começo.
 - **Se o sucesso foi do roteiro ou do momento.** As duas campeãs saíram no mesmo dia. Os inscritos não explicam, porque quase ninguém que assistiu era inscrito.
 - **Por que as pessoas ficam, mas não reagem.** Curtidas por view não subiram e comentários quase não existem.

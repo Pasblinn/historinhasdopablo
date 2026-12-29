@@ -56,6 +56,7 @@ O desenho dos estados da fila está na [Aula 8](08-publicacao-e-seguranca.md#fil
 | Todo dia | Leitura dos nossos números e procura de vídeo repetido na agenda de cada canal |
 | Segunda e quinta | Leitura completa do nicho, em uma hora: assistir até 3 vídeos no mudo, comparar com os nossos |
 | Depois da leitura | Três lições, três ideias próprias, uma mudança no próximo curto e uma no próximo longo. Resumo de até 8 linhas |
+| Terça, desde 29/12 | [Análise dos últimos 7 dias](14-analise-de-7-em-7-dias.md) de todos os canais e até três melhorias |
 | 31/12 e 07/01 | Leituras marcadas dos [testes](10-testes.md) |
 
 ## Quem decide o quê

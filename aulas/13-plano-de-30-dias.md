@@ -1,6 +1,6 @@
 # Aula 13. Plano de 30 dias
 
-[← Aula 12](12-a-operacao-hoje.md) · [Início do curso](../README.md)
+[← Aula 12](12-a-operacao-hoje.md) · [Início do curso](../README.md) · [Aula 14 →](14-analise-de-7-em-7-dias.md)
 
 **Módulo:** Replicar · **Leitura:** 3 min
 
@@ -98,4 +98,4 @@ Marque no calendário o dia 1, o dia 11 e o dia 30. São os três que mais gente
 
 ---
 
-**Anterior:** [Aula 12. A operação hoje](12-a-operacao-hoje.md) · **Fim do curso.** [Voltar ao início](../README.md)
+**Anterior:** [Aula 12. A operação hoje](12-a-operacao-hoje.md) · **Próxima:** [Aula 14. A análise de 7 em 7 dias](14-analise-de-7-em-7-dias.md)

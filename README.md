@@ -2,7 +2,7 @@
 
 **Curso aberto e gratuito: como montar um canal de histórias animadas em vídeo curto, com pesquisa, roteiro, produção e leitura de números.**
 
-Aqui está o nosso processo inteiro, como ele é hoje: o que deu certo, onde erramos, o que estamos testando e os números, inclusive os ruins. São 13 aulas curtas, com exercício no fim, e modelos prontos para copiar.
+Aqui está o nosso processo inteiro, como ele é hoje: o que deu certo, onde erramos, o que estamos testando e os números, inclusive os ruins. São 14 aulas curtas, com exercício no fim, modelos prontos para copiar e uma leitura nova a cada semana analisada.
 
 > **Leia isto antes dos números.** A amostra é pequena: o formato atual só existe desde 24/12/2026 e são poucos vídeos por canal. Duas histórias estouraram e a maioria não. Nada aqui é fórmula comprovada. Nenhum dos nossos canais está monetizado ainda.
 
@@ -45,8 +45,17 @@ As pessoas passaram a ficar mais. Já as curtidas por view não subiram, e só d
 |  | [11. Acertos e erros](aulas/11-acertos-e-erros.md) | O que repetir e o que não repetir | 5 min |
 |  | [12. A operação hoje](aulas/12-a-operacao-hoje.md) | A nossa rotina em 27/12/2026 e uma versão para uma pessoa | 4 min |
 | **Replicar** | [13. Plano de 30 dias](aulas/13-plano-de-30-dias.md) | Tarefas dia a dia, até a primeira decisão | 3 min |
+| **Continuar** | [14. A análise de 7 em 7 dias](aulas/14-analise-de-7-em-7-dias.md) | Uma leitura por semana e até três melhorias com critério | 5 min |
 
-Tempo total de leitura: perto de 78 minutos. Os exercícios levam mais.
+Tempo total de leitura: perto de 83 minutos. Os exercícios levam mais.
+
+## Leituras da semana
+
+Os números mais novos ficam aqui. As aulas guardam a foto do dia em que foram escritas.
+
+| Semana | Em uma frase |
+| --- | --- |
+| [22 a 28/12/2026](semanas/2026-12-29.md) | Nenhum estouro novo. A maior história chegou a 97.086 views, e o começo do vídeo continua separando quem anda |
 
 ## Comece hoje
 
@@ -65,6 +74,7 @@ Tempo total de leitura: perto de 78 minutos. Os exercícios levam mais.
 | [Tabela de traços](modelos/tabela-de-tracos.md) | Comparar fortes e fracos sem se enganar |
 | [Ficha de vídeo estudado](modelos/ficha-de-video-estudado.md) | Assistir com método |
 | [Plano de teste](modelos/plano-de-teste.md) | Decidir com critério escrito antes |
+| [Análise semanal](modelos/analise-semanal.md) | Ler 7 dias de uma vez e escolher até três melhorias |
 | [Checklist](modelos/checklist.md) | Não esquecer nada antes, durante e depois |
 
 O script [`scripts/coletar.py`](scripts/coletar.py) lê os números públicos dos vídeos recentes de uma lista de canais, pela API oficial do YouTube. O passo a passo está na [Aula 4](aulas/04-espionagem.md#coleta-com-a-api-oficial).
@@ -97,8 +107,9 @@ Não publicamos nomes ou links dos nossos canais, nomes dos canais que estudamos
 | --- | --- |
 | 27/12/2026 | Primeira versão, com as duas pesquisas e a leitura das 20 horas |
 | 27/12/2026 | Licença definida e exceção oficial para métricas próprias na [Aula 4](aulas/04-espionagem.md#3-como-comparar) |
+| 29/12/2026 | [Aula 14](aulas/14-analise-de-7-em-7-dias.md), modelo de análise semanal e a primeira [leitura da semana](semanas/2026-12-29.md). Correção: a história E em espanhol entrou no feed depois da leitura de 27/12 |
 
-Próximas leituras dos testes: 31/12/2026 e 07/01/2027.
+Próximas leituras dos testes: 31/12/2026 e 07/01/2027. Próxima leitura da semana: 05/01/2027.
 
 ## Licença
 
