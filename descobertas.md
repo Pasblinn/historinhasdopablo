@@ -10,6 +10,20 @@ As letras das histórias estão na [Aula 2](aulas/02-resultados.md#as-histórias
 
 ## 30/12/2026
 
+### Três dicas de fora, comparadas com os nossos números
+
+**Status:** pista. Lemos 12 dos 95 posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney), que ensina a criar vídeo curto. Ele fala para a câmera e nós contamos histórias animadas, então nem tudo serve para os dois.
+
+| Ele diz | Nós medimos | Situação |
+| --- | --- | --- |
+| O gancho faz nascer uma pergunta, e o vídeo tem que responder ([post de 24/12](https://www.instagram.com/robertmckeaveney/reel/DhUP6JfzHJq/)) | Trechos que respondem uma pergunta pequena ou fecham uma piada perdem 17% menos público, em 14 de 17 vídeos. Só abrir a pergunta não mostrou efeito | **Combina** |
+| O desenho do gráfico de retenção mostra qual parte quebrou: começo, meio ou fim ([post de 13/11](https://www.instagram.com/p/DfrEJGFTZ7J/)) | Acima de 76% no "continuaram assistindo", 3 de 3 histórias estouraram. Abaixo de 72%, nenhuma de 9 | **Combina no começo.** Meio e fim ainda sem resposta |
+| O melhor momento fica colado no fim ([post de 11/12](https://www.instagram.com/robertmckeaveney/reel/DgzDV1LzTSB/)) | Acabar até 1 segundo depois da virada diminuiu a queda final nos vídeos em 3D, mas o percentual assistido não mudou de forma clara | **Falta testar** |
+
+**O que muda para nós:** nada na produção por enquanto. Uma resposta pequena a cada 6 a 10 segundos já era um dos testes marcados, e ganhou mais um motivo.
+
+**Cuidado:** ele mostra quase só vídeos que deram certo. Isso explica bem uma ideia, mas não prova que ela funciona sempre.
+
 ### Conquista: a história E dobrou de tamanho no quarto dia
 
 **Status:** fato.
@@ -65,4 +79,4 @@ O primeiro nível de monetização pede 500 inscritos e 3 milhões de views de S
 
 ## Em estudo
 
-Um criador que ensina métricas e criação de vídeo curto. Vamos separar o que ele diz, o que os nossos números mostram e o que vale testar, com crédito e link. Vira aula quando terminar.
+Os posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney) sobre métricas e criação de vídeo curto: 12 de 95 lidos em 30/12. Vamos separar o que ele diz, o que os nossos números mostram e o que vale testar, com crédito e link. Vira aula quando terminar.
