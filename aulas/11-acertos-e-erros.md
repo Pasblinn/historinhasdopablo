@@ -50,6 +50,8 @@ Roteiros com o mesmo número de linhas deixam reaproveitar a mesma animação, t
 
 Uma história completa em três idiomas saiu em menos de um minuto no próprio computador, e o reconhecimento de fala entendeu 100% das palavras. Usamos a voz paga enquanto o crédito cobre a história inteira. Quando não cobre, a história toda sai com a gratuita, sem parar a fila.
 
+> **Correção de 30/12/2026:** as palavras estavam claras, mas a voz soou muito pior do que a das histórias que estouraram. As histórias novas voltaram para a voz paga. Veja o [diário](../descobertas.md#correção-entender-a-voz-não-é-gostar-da-voz).
+
 ### Pesquisar os fracassos também
 
 A segunda pesquisa comparou as campeãs com as que não andaram. Isso derrubou várias certezas: ritmo de corte, efeitos sonoros, título e duração não explicaram nada. Veja a [Aula 3](03-pesquisa-profunda.md).

@@ -126,7 +126,7 @@ Para testar depois, uma de cada vez. A regra de decisão é a mesma: medianas, 4
 | --- | --- | --- | --- | --- |
 | Volume alto de vídeos de 12 a 25 s | 13/12 a 23/12/2026 | Muitos vídeos por dia encontrariam um campeão | Mediana de 1.159 views em 7 dias. 44,7% continuaram assistindo e 15 segundos por view | Formato parado em 24/12 |
 | Mesma história em três idiomas | Desde 24/12/2026 | Uma história boa funciona em qualquer idioma | Uma funcionou em português e espanhol. Outra só em português. Nenhuma em inglês até agora | Hipótese fraca. Continua por custo baixo, com leitura separada por canal |
-| Voz gratuita no lugar da paga | 24/12/2026 | Dá para manter a clareza sem pagar por crédito | Reconhecimento de fala entendeu 100% das palavras. Efeito na audiência: sem leitura | Reserva aprovada. Voz paga enquanto o crédito cobre a história inteira; senão, tudo com a gratuita. Cada vídeo leva a marca de qual voz usou |
+| Voz gratuita no lugar da paga | 24/12/2026 | Dá para manter a clareza sem pagar por crédito | Reconhecimento de fala entendeu 100% das palavras. Efeito na audiência: sem leitura | Reserva aprovada. Voz paga enquanto o crédito cobre a história inteira; senão, tudo com a gratuita. Cada vídeo leva a marca de qual voz usou. **30/12:** deixou de ser reserva automática ([por quê](../descobertas.md#correção-entender-a-voz-não-é-gostar-da-voz)) |
 | Reels em rajada por programa | 20/12/2026 | Publicar tudo de uma vez economizaria tempo | Conta suspensa em seguida, devolvida em 23/12 | Nunca mais. Veja [Publicação](08-publicacao-e-seguranca.md) |
 
 O teste de volume não foi um experimento controlado: era a operação normal daquele período, lida depois.

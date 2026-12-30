@@ -57,6 +57,10 @@ Os números mais novos ficam aqui. As aulas guardam a foto do dia em que foram e
 | --- | --- |
 | [22 a 28/12/2026](semanas/2026-12-29.md) | Nenhum estouro novo. A maior história chegou a 97.086 views, e o começo do vídeo continua separando quem anda |
 
+## Diário de descobertas
+
+Conquistas, padrões e erros entre uma leitura e outra ficam no [diário de descobertas](descobertas.md). A mais nova, de 30/12/2026: a história E passou de 97 mil para 192 mil views depois de esfriar.
+
 ## Comece hoje
 
 1. Leia a [Aula 1](aulas/01-a-virada.md).
@@ -108,6 +112,7 @@ Não publicamos nomes ou links dos nossos canais, nomes dos canais que estudamos
 | 27/12/2026 | Primeira versão, com as duas pesquisas e a leitura das 20 horas |
 | 27/12/2026 | Licença definida e exceção oficial para métricas próprias na [Aula 4](aulas/04-espionagem.md#3-como-comparar) |
 | 29/12/2026 | [Aula 14](aulas/14-analise-de-7-em-7-dias.md), modelo de análise semanal e a primeira [leitura da semana](semanas/2026-12-29.md). Correção: a história E em espanhol entrou no feed depois da leitura de 27/12 |
+| 30/12/2026 | [Diário de descobertas](descobertas.md) e correção sobre a voz gratuita na [Aula 11](aulas/11-acertos-e-erros.md#voz-gratuita-de-reserva) |
 
 Próximas leituras dos testes: 31/12/2026 e 07/01/2027. Próxima leitura da semana: 05/01/2027.
 
