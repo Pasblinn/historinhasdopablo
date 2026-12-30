@@ -10,6 +10,18 @@ As letras das histórias estão na [Aula 2](aulas/02-resultados.md#as-histórias
 
 ## 30/12/2026
 
+### No Instagram e no Facebook, vídeo com voz de IA agora pede aviso
+
+**Status:** fato. É regra publicada pela Meta, não teste nosso.
+
+Desde 02/12/2026, a Meta pode [deixar de recomendar](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) áudio ou vídeo realista feito com IA que não tenha o aviso. Quem é pego recebe uma notificação e volta a ser recomendado depois de ligar o aviso ou pedir revisão.
+
+**O que muda para nós:** todo Reel com narração de IA passa a sair com o aviso ligado. A Meta não diz se desenho animado com voz sintética entra na regra. Como a voz soa real, preferimos avisar.
+
+**Para copiar:** quem posta pelo aplicativo liga a opção de aviso de IA na tela de publicar. Quem posta pela API manda `is_ai_generated: true` ao criar o Reel, opção que existe [desde 22/06/2026](https://developers.facebook.com/documentation/instagram-platform/changelog).
+
+**Cuidado:** não sabemos se a falta do aviso atrapalhou os nossos posts antigos.
+
 ### O meio também separa as histórias fortes
 
 **Status:** pista. São 13 histórias em papel com 48 horas ou mais, em dois canais.
