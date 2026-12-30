@@ -59,7 +59,7 @@ Os números mais novos ficam aqui. As aulas guardam a foto do dia em que foram e
 
 ## Diário de descobertas
 
-Conquistas, padrões e erros entre uma leitura e outra ficam no [diário de descobertas](descobertas.md). A mais nova, de 30/12/2026: a história E passou de 97 mil para 192 mil views depois de esfriar.
+Conquistas, padrões e erros entre uma leitura e outra ficam no [diário de descobertas](descobertas.md). As mais novas, de 30/12/2026: o trecho de 8 a 20 segundos também separa as histórias fortes, e a história E passou de 97 mil para 214 mil views depois de esfriar.
 
 ## Comece hoje
 
@@ -78,6 +78,7 @@ Conquistas, padrões e erros entre uma leitura e outra ficam no [diário de desc
 | [Tabela de traços](modelos/tabela-de-tracos.md) | Comparar fortes e fracos sem se enganar |
 | [Ficha de vídeo estudado](modelos/ficha-de-video-estudado.md) | Assistir com método |
 | [Plano de teste](modelos/plano-de-teste.md) | Decidir com critério escrito antes |
+| [Diagnóstico de um vídeo](modelos/diagnostico-de-video.md) | Achar onde o vídeo quebrou e conferir as boas práticas antes do próximo |
 | [Análise semanal](modelos/analise-semanal.md) | Ler 7 dias de uma vez e escolher até três melhorias |
 | [Checklist](modelos/checklist.md) | Não esquecer nada antes, durante e depois |
 
@@ -113,6 +114,7 @@ Não publicamos nomes ou links dos nossos canais, nomes dos canais que estudamos
 | 27/12/2026 | Licença definida e exceção oficial para métricas próprias na [Aula 4](aulas/04-espionagem.md#3-como-comparar) |
 | 29/12/2026 | [Aula 14](aulas/14-analise-de-7-em-7-dias.md), modelo de análise semanal e a primeira [leitura da semana](semanas/2026-12-29.md). Correção: a história E em espanhol entrou no feed depois da leitura de 27/12 |
 | 30/12/2026 | [Diário de descobertas](descobertas.md) e correção sobre a voz gratuita na [Aula 11](aulas/11-acertos-e-erros.md#voz-gratuita-de-reserva) |
+| 30/12/2026 | Modelo de [diagnóstico de um vídeo](modelos/diagnostico-de-video.md), com a rotina de análise e as boas práticas de fora conferidas com os nossos números |
 
 Próximas leituras dos testes: 31/12/2026 e 07/01/2027. Próxima leitura da semana: 05/01/2027.
 

@@ -10,6 +10,23 @@ As letras das histórias estão na [Aula 2](aulas/02-resultados.md#as-histórias
 
 ## 30/12/2026
 
+### O meio também separa as histórias fortes
+
+**Status:** pista. São 13 histórias em papel com 48 horas ou mais, em dois canais.
+
+| De cada 100 pessoas que estavam aos 8 segundos | Ainda estavam aos 20 segundos |
+| --- | ---: |
+| Nas três que estouraram (a D em português, a D em espanhol e a E em português) | 86 a 87 |
+| Nas outras dez | 62 a 84 |
+
+**O que muda para nós:** o conserto deixa de ser sempre no começo. Primeiro vemos se as pessoas ficaram no início, depois se o trecho de 8 a 20 segundos segurou e só então olhamos o final.
+
+**Uma surpresa:** a queda dos primeiros 8 segundos do gráfico **não** mostrou o gancho. Nas três fortes ela foi de 35% a 36%, contra 32% na mediana das outras. O que mostra o gancho é o "continuaram assistindo". Aqui discordamos de [Robert McKeaveney](https://www.instagram.com/p/DfrEJGFTZ7J/), que lê o começo pelo gráfico. A ideia de separar o vídeo em partes é dele, e foi ela que nos levou a esta conta.
+
+**Cuidado:** a melhor das fracas ficou a uns 2 pontos das fortes, duas das três fortes são a mesma história em dois idiomas, e nós olhamos cinco trechos antes de escolher este. Pode ser sorte. Vamos conferir com histórias novas.
+
+**Para copiar:** a ordem das perguntas, a conta e as boas práticas estão no [diagnóstico de um vídeo](modelos/diagnostico-de-video.md).
+
 ### Três dicas de fora, comparadas com os nossos números
 
 **Status:** pista. Lemos 12 dos 95 posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney), que ensina a criar vídeo curto. Ele fala para a câmera e nós contamos histórias animadas, então nem tudo serve para os dois.
@@ -17,7 +34,7 @@ As letras das histórias estão na [Aula 2](aulas/02-resultados.md#as-histórias
 | Ele diz | Nós medimos | Situação |
 | --- | --- | --- |
 | O gancho faz nascer uma pergunta, e o vídeo tem que responder ([post de 24/12](https://www.instagram.com/robertmckeaveney/reel/DhUP6JfzHJq/)) | Trechos que respondem uma pergunta pequena ou fecham uma piada perdem 17% menos público, em 14 de 17 vídeos. Só abrir a pergunta não mostrou efeito | **Combina** |
-| O desenho do gráfico de retenção mostra qual parte quebrou: começo, meio ou fim ([post de 13/11](https://www.instagram.com/p/DfrEJGFTZ7J/)) | Acima de 76% no "continuaram assistindo", 3 de 3 histórias estouraram. Abaixo de 72%, nenhuma de 9 | **Combina no começo.** Meio e fim ainda sem resposta |
+| O desenho do gráfico de retenção mostra qual parte quebrou: começo, meio ou fim ([post de 13/11](https://www.instagram.com/p/DfrEJGFTZ7J/)) | Acima de 76% no "continuaram assistindo", 3 de 3 histórias estouraram. Abaixo de 72%, nenhuma de 9 | **Combina em parte.** No começo, o gráfico nos enganou; [no meio, ajudou](#o-meio-também-separa-as-histórias-fortes). Fim ainda sem resposta |
 | O melhor momento fica colado no fim ([post de 11/12](https://www.instagram.com/robertmckeaveney/reel/DgzDV1LzTSB/)) | Acabar até 1 segundo depois da virada diminuiu a queda final nos vídeos em 3D, mas o percentual assistido não mudou de forma clara | **Falta testar** |
 
 **O que muda para nós:** nada na produção por enquanto. Uma resposta pequena a cada 6 a 10 segundos já era um dos testes marcados, e ganhou mais um motivo.
@@ -33,7 +50,8 @@ As letras das histórias estão na [Aula 2](aulas/02-resultados.md#as-histórias
 | 27/12, 19:47 | 24 h | 75.242 | 26.675 |
 | 29/12, 01:06 | 53 h | 97.086 | 27.098 |
 | 30/12, 15:30 | 91 h | 131.632 | 27.636 |
-| 30/12, 18:12 | 94 h | **192.556** | 27.712 |
+| 30/12, 18:12 | 94 h | 192.556 | 27.712 |
+| 30/12, 19:42 | 96 h | **214.383** | 27.732 |
 
 A E tinha esfriado: fez 75 mil views no primeiro dia e só 22 mil nas 29 horas seguintes. No quarto dia o contador subiu cerca de 61 mil em menos de 3 horas. O canal foi a 297 inscritos; em 25/12 eram 61.
 
@@ -79,4 +97,4 @@ O primeiro nível de monetização pede 500 inscritos e 3 milhões de views de S
 
 ## Em estudo
 
-Os posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney) sobre métricas e criação de vídeo curto: 12 de 95 lidos em 30/12. Vamos separar o que ele diz, o que os nossos números mostram e o que vale testar, com crédito e link. Vira aula quando terminar.
+Os posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney) sobre métricas e criação de vídeo curto: 12 de 95 lidos em 30/12. Vamos separar o que ele diz, o que os nossos números mostram e o que vale testar, com crédito e link. Vira aula quando terminar. Até lá, as práticas já conferidas ficam no [diagnóstico de um vídeo](modelos/diagnostico-de-video.md).

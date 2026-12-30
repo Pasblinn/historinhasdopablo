@@ -41,7 +41,7 @@ Este passo vem antes de qualquer opinião sobre roteiro.
 | Um lote de centenas ou poucos milhares, e parou | **Mostrado e passado** | Olhar "continuaram assistindo" e a abertura |
 | Segue subindo depois do segundo dia | **Andando** | Não mexer. Anotar o que ele tem |
 
-O limite de 10 views é nosso, para uma primeira triagem. Quem confirma é a origem das views no painel. Em [Resultados](02-resultados.md#quando-o-canal-nem-é-mostrado) há mais detalhes.
+O limite de 10 views é nosso, para uma primeira triagem. Quem confirma é a origem das views no painel. Para os vídeos do grupo **mostrado e passado**, o [diagnóstico de um vídeo](../modelos/diagnostico-de-video.md) ajuda a achar se a perda foi no começo, no meio ou no fim. Em [Resultados](02-resultados.md#quando-o-canal-nem-é-mostrado) há mais detalhes.
 
 ## Passo 3. Diga o que é "estourar" antes de olhar
 

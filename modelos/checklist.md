@@ -22,6 +22,7 @@ Copie esta lista e marque conforme avançar. A ordem importa mais que a velocida
 - [ ] Cada frase cabe em um desenho.
 - [ ] O final muda o sentido do começo.
 - [ ] Abertura, lugar, virada e montagem são diferentes dos últimos vídeos.
+- [ ] Passei pela [lista de boas práticas](diagnostico-de-video.md#3-antes-de-aprovar-um-roteiro).
 - [ ] Uma pessoa leu em voz alta e aprovou.
 
 ## Para cada vídeo
@@ -50,6 +51,7 @@ Copie esta lista e marque conforme avançar. A ordem importa mais que a velocida
 - [ ] Vi primeiro se o vídeo foi mostrado no feed. [Como saber](../aulas/02-resultados.md#quando-o-canal-nem-é-mostrado)
 - [ ] Anotei views, continuaram assistindo, percentual assistido, segundos por view, curtidas e inscritos, com data e hora.
 - [ ] Comparei só com vídeos do mesmo canal.
+- [ ] Achei onde ele quebrou: começo, meio ou fim. [Diagnóstico](diagnostico-de-video.md#1-onde-o-vídeo-quebrou)
 - [ ] Anotei o que mudou neste vídeo em relação aos outros.
 
 ## Toda semana
