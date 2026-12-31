@@ -8,6 +8,26 @@ O que aprendemos entre uma leitura semanal e outra: conquistas, padrões e erros
 
 As letras das histórias estão na [Aula 2](aulas/02-resultados.md#as-histórias) e na [leitura de 29/12](semanas/2026-12-29.md). Views são do contador público, pela API oficial do YouTube. Contas e comparações são **cálculo nosso, não fornecido pelo YouTube**.
 
+## 31/12/2026
+
+### Passamos de 500 inscritos e 400 mil views em português
+
+**Fato.** Entre 30/12 às 21h e 31/12 às 14h01, o canal passou de **340 para 528 inscritos**. Os 53 vídeos públicos desta produção passaram de 330.786 para **400.908 views** no total, contando a estreia de hoje.
+
+Das 70.122 views que entraram nesse intervalo, 66.774 vieram da história E. Isso representa **95,2% do crescimento em views**. Os demais vídeos, juntos, ganharam 3.348. Esses números não dizem quantos inscritos vieram de cada história.
+
+**Para testar no seu canal** · Compare duas leituras do contador público. Some o crescimento de todos os vídeos e refaça a conta tirando o que mais cresceu. A segunda conta mostra se o restante do catálogo também está ganhando público.
+
+Os 500 inscritos são um dos [requisitos do programa de parcerias](https://support.google.com/youtube/answer/13429240?hl=pt-BR). Para acompanhar a outra meta, consulte as visualizações qualificadas na aba Ganhos do Studio. O total de views públicas sozinho não confirma a monetização.
+
+### A história E passou de 300 mil views no quinto dia
+
+**Fato.** Na leitura de 24 horas, a história E em português tinha 75.242 views. Hoje, às 07h37, o contador marcava 284.181. Às 13h36, chegou a **300.027**.
+
+Das views que o contador mostrava nessa última leitura, **74,9% apareceram depois da leitura de 24 horas**. Para a história D em português, a [primeira medição](aulas/02-resultados.md) foi com 35 horas de publicação. Ela passou de 26.675 para 27.775 views. Só 4,0% do total veio depois dessa medição. Como os horários de partida são diferentes, a comparação é aproximada.
+
+Vale guardar a leitura do primeiro dia e repetir a conta com sete dias. Esses dois casos mostram quanto o resultado pode mudar depois da estreia. Ainda não sabemos por que a E voltou a crescer.
+
 ## 30/12/2026
 
 ### No Instagram e no Facebook, vídeo com voz de IA agora pede aviso
