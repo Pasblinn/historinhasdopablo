@@ -2,7 +2,7 @@
 
 **Curso aberto e gratuito: como montar um canal de histórias animadas em vídeo curto, com pesquisa, roteiro, produção e leitura de números.**
 
-Aqui está o nosso processo inteiro, como ele é hoje: o que deu certo, onde erramos, o que estamos testando e os números, inclusive os ruins. São 14 aulas curtas, com exercício no fim, modelos prontos para copiar e uma leitura nova a cada semana analisada.
+Aqui está o nosso processo inteiro, como ele é hoje: o que deu certo, onde erramos, o que estamos testando e os números, inclusive os ruins. São 15 aulas curtas, com exercício no fim, modelos prontos para copiar e uma leitura nova a cada semana analisada.
 
 > **Leia isto antes dos números.** A amostra é pequena: o formato atual só existe desde 24/12/2026 e são poucos vídeos por canal. Duas histórias estouraram e a maioria não. Nada aqui é fórmula comprovada. Nenhum dos nossos canais está monetizado ainda.
 
@@ -46,8 +46,9 @@ As pessoas passaram a ficar mais. Já as curtidas por view não subiram, e só d
 |  | [12. A operação hoje](aulas/12-a-operacao-hoje.md) | A nossa rotina em 27/12/2026 e uma versão para uma pessoa | 4 min |
 | **Replicar** | [13. Plano de 30 dias](aulas/13-plano-de-30-dias.md) | Tarefas dia a dia, até a primeira decisão | 3 min |
 | **Continuar** | [14. A análise de 7 em 7 dias](aulas/14-analise-de-7-em-7-dias.md) | Uma leitura por semana e até três melhorias com critério | 5 min |
+|  | [15. A dica de fora nos seus números](aulas/15-dicas-de-fora.md) | Três caixas para qualquer conselho: o que o autor diz, o que você mediu e o que vai testar | 8 min |
 
-Tempo total de leitura: perto de 83 minutos. Os exercícios levam mais.
+Tempo total de leitura: perto de 91 minutos. Os exercícios levam mais.
 
 ## Leituras da semana
 
@@ -115,6 +116,7 @@ Não publicamos nomes ou links dos nossos canais, nomes dos canais que estudamos
 | 29/12/2026 | [Aula 14](aulas/14-analise-de-7-em-7-dias.md), modelo de análise semanal e a primeira [leitura da semana](semanas/2026-12-29.md). Correção: a história E em espanhol entrou no feed depois da leitura de 27/12 |
 | 30/12/2026 | [Diário de descobertas](descobertas.md) e correção sobre a voz gratuita na [Aula 11](aulas/11-acertos-e-erros.md#voz-gratuita-de-reserva) |
 | 30/12/2026 | Modelo de [diagnóstico de um vídeo](modelos/diagnostico-de-video.md), com a rotina de análise e as boas práticas de fora conferidas com os nossos números |
+| 01/01/2027 | [Aula 15](aulas/15-dicas-de-fora.md): os 95 posts de fora conferidos com os nossos números, com três testes. Diário e diagnóstico atualizados |
 
 Próximas leituras dos testes: 31/12/2026 e 07/01/2027. Próxima leitura da semana: 05/01/2027.
 

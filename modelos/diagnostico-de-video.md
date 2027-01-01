@@ -1,10 +1,10 @@
 # Diagnóstico de um vídeo e boas práticas
 
-[Voltar à Aula 14](../aulas/14-analise-de-7-em-7-dias.md) · [Início do curso](../README.md)
+[Voltar à Aula 14](../aulas/14-analise-de-7-em-7-dias.md) · [Aula 15: dica de fora nos seus números](../aulas/15-dicas-de-fora.md) · [Início do curso](../README.md)
 
-Use em cada vídeo com 48 horas ou mais, e de novo antes de aprovar um roteiro novo. A ideia de ler o gráfico por partes e várias das práticas vêm de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney), que ensina a criar vídeo curto. O texto é nosso, e cada ideia tem o link do post dele.
+Use em cada vídeo com 48 horas ou mais, e de novo antes de aprovar um roteiro novo. A ideia de ler o gráfico por partes e várias das práticas vêm de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney), que ensina a criar vídeo curto. O texto é nosso, e cada ideia tem o link do post dele. O cruzamento dos 95 posts dele com os nossos números está na [Aula 15](../aulas/15-dicas-de-fora.md).
 
-> **Página em construção.** Lemos 12 dos 95 posts dele até 30/12/2026. Ela cresce a cada leitura e é conferida toda semana com os nossos números. Prática que não se confirmar fica aqui, marcada como **caiu**.
+> **Página viva.** Lemos os 95 posts dele até 01/01/2027. Ela é conferida toda semana com os nossos números. Prática que não se confirmar fica aqui, marcada como **caiu**.
 
 ## 1. Onde o vídeo quebrou
 
@@ -47,14 +47,17 @@ Responda nesta ordem e **pare no primeiro "não"**. É ali que está o conserto.
 | A primeira imagem já mostra o risco ([post](https://www.instagram.com/robertmckeaveney/reel/DgzDV1LzTSB/)) | Alguém sofrendo a regra antes dos 8 segundos segurou nos 5 vídeos que fazem isso. É pista | Abra com a consequência acontecendo |
 | Uma ideia visual por vez, que se entende sem som ([post](https://www.instagram.com/robertmckeaveney/reel/Dg6x99WzwX5/)) | Já era regra da casa, sem medida separada | Assista ao vídeo mudo antes de aprovar |
 | Edição simples basta ([post](https://www.instagram.com/robertmckeaveney/reel/DgHUE9ozzWU/)) | A nossa história com mais views é a que menos corta | Efeito que não conta a história sai |
+| Piada curta fechando o bloco ([post](https://www.instagram.com/robertmckeaveney/reel/DgHUE9ozzWU/)) | Nos vídeos de humor em papel: 28% menos perda, em 6 de 6 | Uma piada por bloco, ligada à regra |
+| Julgue contra o seu próprio normal, na mesma idade ([vídeo](https://www.youtube.com/watch?v=vuLfDsdUjLU)) | Já é a pergunta 5 da parte 1 | Sem olhar para o número do vizinho |
 
 ### Testar, um por vez
 
 | Ele diz | O que falta |
 | --- | --- |
-| O melhor momento fica colado no fim ([post](https://www.instagram.com/robertmckeaveney/reel/DgzDV1LzTSB/)) | Nos nossos vídeos em 3D a queda final diminuiu, mas o percentual assistido não mudou de forma clara |
-| Refaça um formato que já funcionou, com assunto seu ([post](https://www.instagram.com/robertmckeaveney/reel/Dhkr8-yT9KR/)) | O mesmo molde já deu vídeo muito forte e muito fraco para nós. Copie a mecânica, nunca a imagem ou o roteiro |
-| Publique duas aberturas do mesmo vídeo como teste ([post](https://www.instagram.com/robertmckeaveney/reel/DgHUE9ozzWU/)) | Ainda faltam ler os posts dele sobre isso |
+| O melhor momento fica colado no fim ([post](https://www.instagram.com/robertmckeaveney/reel/DgzDV1LzTSB/)) | Nos nossos vídeos em 3D a queda final diminuiu, mas o percentual assistido não mudou de forma clara. É o teste 1 da [Aula 15](../aulas/15-dicas-de-fora.md#o-que-vamos-testar) |
+| Refaça um formato que já funcionou, com assunto seu ([post](https://www.instagram.com/robertmckeaveney/reel/Dhkr8-yT9KR/)) | O mesmo molde já deu vídeo muito forte e muito fraco para nós. Copie a mecânica, nunca a imagem ou o roteiro. É o teste 2 da [Aula 15](../aulas/15-dicas-de-fora.md#o-que-vamos-testar) |
+| Duas aberturas do mesmo vídeo, como teste ([post](https://www.instagram.com/robertmckeaveney/reel/DgHUE9ozzWU/), [post](https://www.instagram.com/robertmckeaveney/reel/DfY-8rETTPs/)) | Nos 5 exemplos que ele mostra, as versões do mesmo tema foram de 2,4 mil a 125 mil views. Sem leitura nos nossos vídeos |
+| Narração com pausa no fim da frase; pergunta sobe, resposta desce ([post](https://www.instagram.com/robertmckeaveney/reel/DhMwgv5TxoB/)) | Nunca medimos por jeito de narrar. É o teste 3 da [Aula 15](../aulas/15-dicas-de-fora.md#o-que-vamos-testar), o mais barato: mesma voz e mesmo roteiro |
 | Comece no detalhe e abra para o todo ([post](https://www.instagram.com/robertmckeaveney/reel/DhUP6JfzHJq/)) | Sem leitura nas histórias em papel |
 | O fim volta ao início sem emenda ([post](https://www.instagram.com/robertmckeaveney/reel/Dg4PTZ7TdxG/)) | Sem leitura |
 
@@ -63,10 +66,27 @@ Responda nesta ordem e **pare no primeiro "não"**. É ali que está o conserto.
 - **Espelhar, acelerar ou mudar o brilho para repostar o mesmo vídeo** ([post](https://www.instagram.com/robertmckeaveney/reel/DhcM863zfny/)). Tenta enganar a checagem de vídeo repetido e põe o canal em risco.
 - **Legenda no meio da tela** ([post](https://www.instagram.com/robertmckeaveney/reel/Dg6x99WzwX5/)). Funciona para quem fala para a câmera. Na animação, a história acontece ali.
 - **Muita informação na primeira frase** ([post](https://www.instagram.com/robertmckeaveney/reel/DgB81DrOExl/)). Frase longa empurra a explicação para o trecho em que mais perdemos gente.
+- **Irritar de propósito para gerar reação** ([post](https://www.instagram.com/robertmckeaveney/reel/DeGE4DozqQx/)). Rendeu 769 mil curtidas nele e só 3 envios por 100 curtidas. Não combina com o nosso tom.
+- **"Me siga" com o cartão do perfil no fim** ([post](https://www.instagram.com/robertmckeaveney/reel/DgHUE9ozzWU/)). É para quem aparece na câmera.
+- **Número de seguidores mostrado em cartão dentro do vídeo como prova** ([post](https://www.instagram.com/robertmckeaveney/reel/DeV6hfvTKfl/)). Um cartão dele mostrava 716 mil numa data em que tinha menos de 100 mil. Só número que bate com a linha do tempo.
+
+### Para vídeo de dica ou de produto, não para história animada
+
+A conta de envios é **cálculo nosso** sobre os números públicos dos posts dele: envios por 100 curtidas.
+
+| O que ele faz | Número dele | Cuidado |
+| --- | --- | --- |
+| Lista com tempo, para que serve e uma imagem de referência em cada item ([post](https://www.instagram.com/robertmckeaveney/reel/Dd798-qzz57/)) | 167 mil curtidas, 22 envios por 100 | Um fato por bloco, texto que se entende sem som |
+| Parte de uma situação que a pessoa reconhece em alguém ([post](https://www.instagram.com/robertmckeaveney/reel/Dd5k6MCzGXC/)) | 56 envios por 100, o maior entre os conselhos | Só situação verdadeira, sem antes e depois inventado |
+| Número simples explicado na tela, que abre e fecha o vídeo ([post](https://www.instagram.com/robertmckeaveney/reel/DdQTsGVzkjR/)) | 34 envios por 100 | O mesmo dado no começo e no fim |
+| Bastidor que revela como um efeito foi feito ([post](https://www.instagram.com/robertmckeaveney/reel/Dc2VBAuTtFq/)) | 32 envios por 100, com só 5,1 mil curtidas | Mostrar como o resultado saiu, com tela real |
+| Brincadeira para mandar a um amigo ([post](https://www.instagram.com/robertmckeaveney/reel/DeQeTsUzzc4/)) | 703 mil curtidas, 63 envios por 100, o maior do perfil | Só entre pessoas de verdade |
+
+Nunca junto disso: promessa de resultado, escassez falsa ou enquete com voto falso. O nosso envio é de 1 ou 2 por vídeo, então nada disso foi medido em canal nosso.
 
 ### Sem resposta
 
-Postar todo dia, melhor horário, hashtag e impulsionar. Ele recomenda ou descarta, mas nós não medimos. Não mudamos nada por causa disso.
+Postar todo dia, melhor horário, hashtag e impulsionar. Ele recomenda ou descarta, mas nós não medimos. Não mudamos nada por causa disso. Pedir opinião nos comentários ([post](https://www.instagram.com/robertmckeaveney/reel/DdW2SOHTbJR/)): nele deu 6,6 comentários por 100 curtidas, o maior do perfil, com alcance pequeno. Nos nossos canais, sem leitura.
 
 ## 3. Antes de aprovar um roteiro
 
@@ -90,3 +110,4 @@ Postar todo dia, melhor horário, hashtag e impulsionar. Ele recomenda ou descar
 ## Histórico
 
 - **30/12/2026:** primeira versão, com 12 de 95 posts lidos.
+- **01/01/2027:** estudo fechado, com 95 de 95 posts lidos; o cruzamento virou a [Aula 15](../aulas/15-dicas-de-fora.md). Entraram a piada curta em "Usar já", a narração e o critério dos testes em "Testar", três itens em "Não usar" e a parte de vídeo de dica ou produto.

@@ -1,6 +1,6 @@
 # Aula 14. A análise de 7 em 7 dias
 
-[← Aula 13](13-plano-de-30-dias.md) · [Início do curso](../README.md)
+[← Aula 13](13-plano-de-30-dias.md) · [Início do curso](../README.md) · [Aula 15 →](15-dicas-de-fora.md)
 
 **Módulo:** Continuar · **Leitura:** 5 min
 
@@ -128,4 +128,4 @@ Marque uma hora fixa na sua semana. Preencha o [modelo](../modelos/analise-seman
 
 ---
 
-**Anterior:** [Aula 13. Plano de 30 dias](13-plano-de-30-dias.md) · **Fim do curso.** [Voltar ao início](../README.md)
+**Anterior:** [Aula 13. Plano de 30 dias](13-plano-de-30-dias.md) · **Próxima:** [Aula 15. Como testar a dica de um especialista nos seus números](15-dicas-de-fora.md) · [Voltar ao início](../README.md)

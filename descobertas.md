@@ -8,6 +8,22 @@ O que aprendemos entre uma leitura semanal e outra: conquistas, padrões e erros
 
 As letras das histórias estão na [Aula 2](aulas/02-resultados.md#as-histórias) e na [leitura de 29/12](semanas/2026-12-29.md). Views são do contador público, pela API oficial do YouTube. Contas e comparações são **cálculo nosso, não fornecido pelo YouTube**.
 
+## 01/01/2027
+
+### Estudo de fora fechado: 95 posts conferidos nos nossos números
+
+**Status:** pista.
+
+Lemos os 95 posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney) sobre métricas e criação de vídeo curto, e o vídeo em que ele mostra os números por dentro. Cada ideia foi para uma de três caixas: o que ele diz, o que os nossos números mostram e o que vamos testar. O resultado está na [Aula 15](aulas/15-dicas-de-fora.md).
+
+**O que combinou:** a pergunta precisa de resposta (17% menos perda ao fechar perguntas pequenas, em 14 de 17 vídeos); quem fica no começo separa quem estoura (acima de 76% no "continuaram assistindo", 3 de 3 estouraram); a piada curta ajuda a segurar (28% menos perda, em 6 de 6).
+
+**O que ele mais repete veio pela metade:** copiar um formato que já funcionou. Nos 15 pares que ele mesmo mostra, a versão nova passou o original em 4, empatou em 1 e ficou abaixo em 10. Aqui, o mesmo tipo de história foi de 0,03 a 51 vezes o normal do canal.
+
+**O que mais chamou atenção:** o vídeo mais enviado do perfil não é um conselho. É uma brincadeira entre dois amigos, com 440 mil envios em 703 mil curtidas. Entre os conselhos, o que as pessoas mais mandam umas às outras é uma situação que lembra alguém. Ainda não conseguimos medir isso: o nosso envio é de 1 ou 2 por vídeo.
+
+**Para testar no seu canal** · Antes de adotar uma dica de fora, procure um número do seu canal que responda a ela. Se não houver, escreva o teste com o critério antes de produzir.
+
 ## 31/12/2026
 
 ### Passamos de 500 inscritos e 400 mil views em português
@@ -61,7 +77,7 @@ Desde 02/12/2026, a Meta pode [deixar de recomendar](https://about.fb.com/news/2
 
 ### Três dicas de fora, comparadas com os nossos números
 
-**Status:** pista. Lemos 12 dos 95 posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney), que ensina a criar vídeo curto. Ele fala para a câmera e nós contamos histórias animadas, então nem tudo serve para os dois.
+**Status:** pista. Lemos 12 dos 95 posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney), que ensina a criar vídeo curto (em 01/01/2027 o estudo chegou aos 95: [Aula 15](aulas/15-dicas-de-fora.md)). Ele fala para a câmera e nós contamos histórias animadas, então nem tudo serve para os dois.
 
 | Ele diz | Nós medimos | Situação |
 | --- | --- | --- |
@@ -129,4 +145,4 @@ O primeiro nível de monetização pede 500 inscritos e 3 milhões de views de S
 
 ## Em estudo
 
-Os posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney) sobre métricas e criação de vídeo curto: 12 de 95 lidos em 30/12. Vamos separar o que ele diz, o que os nossos números mostram e o que vale testar, com crédito e link. Vira aula quando terminar. Até lá, as práticas já conferidas ficam no [diagnóstico de um vídeo](modelos/diagnostico-de-video.md).
+Os posts de [Robert McKeaveney](https://www.instagram.com/robertmckeaveney) sobre métricas e criação de vídeo curto: **95 de 95 lidos em 01/01/2027**. O cruzamento virou a [Aula 15](aulas/15-dicas-de-fora.md). As práticas continuam no [diagnóstico de um vídeo](modelos/diagnostico-de-video.md).
